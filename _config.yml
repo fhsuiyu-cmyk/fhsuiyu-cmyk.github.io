@@ -1,7 +1,7 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
-theme: just-the-docs
-
+title: AI工具测评和导航
+description: 收录、测评和对比常用AI工具，帮助用户快速找到合适的AI产品
+url: "https://fhsuiyu-cmyk.github.io"
+baseurl: ""
 url: https://just-the-docs.github.io
 
 aux_links:
